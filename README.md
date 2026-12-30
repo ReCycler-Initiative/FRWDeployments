@@ -1,6 +1,6 @@
 # FRWDeployments
 
-An industry-agnostic, hosted MCP solution generator that turns company data and a
+An industry-agnostic, hosted MCP solution generator that turns data and a
 confirmed problem brief into a ready-to-use proposal, plan, report or action list.
 
 Customers use their existing MCP-compatible AI client. No custom web portal is
