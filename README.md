@@ -15,9 +15,10 @@ repository; they are not part of this codebase.
 
 ## Architecture
 
-[View the architecture document](architecture/architecture.html).
+- [Architecture in English](architecture/architecture.html)
+- [Arkkitehtuuri suomeksi](architecture/arkkitehtuuri.html)
 
-The document contains the system overview and a detailed diagram of manual
+Both documents contain the system overview and a detailed diagram of manual
 imports, read-only integrations and their separate authorization requirements.
 GitHub displays HTML as source: download the file and open it in a browser to view
 the diagrams. The diagrams and styles are embedded in the file; Google Fonts are
